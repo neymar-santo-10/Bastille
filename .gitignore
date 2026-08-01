@@ -1,0 +1,17 @@
+# CLIENT DATA. Never commit. Git history is permanent.
+data/
+output/
+
+# secrets
+.env
+*.key
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# os
+.DS_Store

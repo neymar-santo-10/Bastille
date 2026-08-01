@@ -1,0 +1,7 @@
+# PROPOSED, not approved. Confirm before installing.
+pdfplumber        # PDF text and table extraction
+pandas            # CSV tables
+pyyaml            # config
+anthropic         # LLM client
+python-dotenv     # secrets
+pytest            # tests
