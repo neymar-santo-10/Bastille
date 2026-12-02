@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>BastilleFirm Creators</title>
+<meta name="description" content="Flat-fee video editing, posting and file protection for independent creators. No revenue share.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+  /* Layout: one centered column of ruled sections; a two-column hero whose right side is a delivery slip; rate cards in a wrapping grid. */
+  :root {
+    --bg: #F3F4F7;
+    --surface: #FFFFFF;
+    --ink: #131A2C;
+    --muted: #566077;
+    --line: #D8DCE5;
+    --brass: #87632D;
+    --brass-wash: #F2E9D9;
+    --ok: #2F6B4F;
+    --display: "Bodoni Moda", "Bodoni 72", Didot, Georgia, serif;
+    --body: "IBM Plex Sans", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0D1220; --surface: #151C2E; --ink: #E8EBF2; --muted: #A2A9BA;
+      --line: #283049; --brass: #D4AA6A; --brass-wash: #2A2416; --ok: #7CC39E;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0D1220; --surface: #151C2E; --ink: #E8EBF2; --muted: #A2A9BA;
+    --line: #283049; --brass: #D4AA6A; --brass-wash: #2A2416; --ok: #7CC39E;
+    color-scheme: dark;
+  }
+
+  body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 16px; line-height: 1.6; }
+  .wrap {
+    max-width: 1080px; margin: 0 auto;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0 48px;
+  }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; border-radius: 4px; }
+  h1, h2, h3 { font-family: var(--display); font-weight: 500; line-height: 1.12; margin: 0; text-wrap: balance; }
+  h2 { font-size: clamp(1.9rem, 4vw, 2.6rem); }
+  h3 { font-size: 1.35rem; }
+  p { margin: 0; }
+  .label { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--brass); }
+  .muted { color: var(--muted); }
+
+  /* Header */
+  .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-block: 20px; border-bottom: 1px solid var(--line); }
+  .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .brand svg { width: 40px; height: 40px; color: var(--ink); flex: none; }
+  .brand span { font-family: var(--display); font-size: 1.35rem; font-weight: 700; letter-spacing: 0.01em; }
+  .nav { display: flex; flex-wrap: wrap; align-items: center; gap: 20px; font-size: 0.95rem; }
+  .nav a { text-decoration: none; color: var(--muted); }
+  .nav a:hover { color: var(--ink); }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; font: 600 0.95rem/1 var(--body); padding: 14px 20px; border-radius: 6px; text-decoration: none; border: 1px solid var(--ink); cursor: pointer; }
+  .btn-solid { background: var(--ink); color: var(--bg); }
+  .btn-solid:hover { background: var(--brass); border-color: var(--brass); color: var(--surface); }
+  .btn-line { background: transparent; color: var(--ink); }
+  .btn-line:hover { border-color: var(--brass); color: var(--brass); }
+  .nav .btn { padding: 10px 16px; color: var(--bg); }
+
+  /* Hero */
+  .hero { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.85fr); gap: 48px; align-items: center; padding-block: 64px 56px; }
+  .hero h1 { font-size: clamp(2.6rem, 6.4vw, 4.6rem); }
+  .hero h1 em { font-style: italic; color: var(--brass); }
+  .lede { margin-top: 24px; font-size: 1.15rem; max-width: 34em; color: var(--muted); }
+  .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+  .fine { margin-top: 20px; font-family: var(--mono); font-size: 0.8rem; color: var(--muted); }
+
+  .slip { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; font-family: var(--mono); font-size: 0.82rem; min-width: 0; }
+  .slip-head { display: flex; justify-content: space-between; gap: 12px; padding: 14px 18px; border-bottom: 1px dashed var(--line); }
+  .slip dl { margin: 0; padding: 8px 18px 4px; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 16px; }
+  .slip dt { color: var(--muted); padding-block: 8px; border-bottom: 1px solid var(--line); }
+  .slip dd { margin: 0; padding-block: 8px; border-bottom: 1px solid var(--line); text-align: right; overflow-wrap: anywhere; }
+  .slip dt:last-of-type, .slip dd:last-of-type { border-bottom: 0; }
+  .slip .ok { color: var(--ok); }
+  .slip-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; border-top: 1px dashed var(--line); }
+  .badge { font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; padding: 4px 8px; border-radius: 3px; background: var(--brass-wash); color: var(--brass); }
+
+  /* Sections */
+  section { padding-block: 64px; border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+  .sec-head { display: grid; gap: 12px; margin-bottom: 36px; max-width: 44em; }
+  .sec-head p { color: var(--muted); }
+
+  /* Compare */
+  .compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .figure { padding: 28px; border: 1px solid var(--line); border-radius: 4px; background: var(--surface); display: grid; gap: 10px; align-content: start; }
+  .figure .num { font-family: var(--display); font-size: clamp(2.6rem, 6vw, 3.6rem); line-height: 1; font-variant-numeric: tabular-nums; }
+  .figure.ours { border-color: var(--brass); }
+  .figure.ours .num { color: var(--brass); }
+  .math { margin-top: 24px; max-width: 44em; color: var(--muted); }
+  .math strong { color: var(--ink); font-weight: 600; }
+
+  /* Rates */
+  .rates { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+  .rate { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 24px; display: grid; grid-template-rows: auto auto 1fr; gap: 14px; }
+  .rate .price { font-family: var(--display); font-size: 2.4rem; line-height: 1; font-variant-numeric: tabular-nums; }
+  .rate .price small { font-family: var(--body); font-size: 0.9rem; color: var(--muted); }
+  .rate ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 0.95rem; align-content: start; }
+  .rate li { padding-left: 18px; position: relative; }
+  .rate li::before { content: ""; position: absolute; left: 0; top: 0.65em; width: 8px; height: 1px; background: var(--brass); }
+  .rate .per { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); }
+  .addon { margin-top: 16px; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px 32px; align-items: center; padding: 24px; border: 1px dashed var(--brass); border-radius: 4px; }
+  .addon .price { font-family: var(--display); font-size: 2rem; color: var(--brass); white-space: nowrap; }
+  .terms { margin-top: 24px; display: grid; gap: 6px; color: var(--muted); font-size: 0.95rem; }
+
+  /* Commitments */
+  .rules { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px 40px; }
+  .rule { display: grid; gap: 6px; padding-top: 16px; border-top: 2px solid var(--ink); }
+  .rule h3 { font-size: 1.2rem; }
+  .rule p { color: var(--muted); }
+
+  /* Steps */
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; counter-reset: step; max-width: 46em; }
+  .steps li { counter-increment: step; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 16px; padding-block: 20px; border-bottom: 1px solid var(--line); }
+  .steps li::before { content: counter(step); font-family: var(--display); font-size: 2rem; line-height: 1; color: var(--brass); }
+  .steps strong { display: block; font-weight: 600; margin-bottom: 4px; }
+  .steps p { color: var(--muted); }
+
+  .leave { margin-top: 40px; padding: 24px; background: var(--brass-wash); border-radius: 4px; max-width: 46em; display: grid; gap: 6px; }
+  .leave strong { font-weight: 600; }
+
+  /* Free edit */
+  .free { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: start; }
+  .free p { color: var(--muted); }
+  .mailbox { background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 24px; display: grid; gap: 14px; }
+  .addr { font-family: var(--mono); font-size: 1.1rem; user-select: all; overflow-wrap: anywhere; }
+  .copy-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  .status { font-size: 0.9rem; color: var(--ok); min-height: 1.4em; }
+
+  /* FAQ */
+  .faq { max-width: 46em; }
+  .faq details { border-bottom: 1px solid var(--line); }
+  .faq summary { cursor: pointer; list-style: none; padding-block: 18px; font-weight: 600; display: flex; justify-content: space-between; gap: 16px; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; font-family: var(--mono); color: var(--brass); }
+  .faq details[open] summary::after { content: "\2212"; }
+  .faq details p { padding-bottom: 18px; color: var(--muted); }
+
+  footer { border-top: 1px solid var(--line); padding-block: 28px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 0.9rem; color: var(--muted); }
+
+  @media (max-width: 760px) {
+    .hero { grid-template-columns: minmax(0, 1fr); gap: 36px; padding-block: 40px 40px; }
+    .compare, .free { grid-template-columns: minmax(0, 1fr); }
+    .addon { grid-template-columns: minmax(0, 1fr); }
+    .nav a:not(.btn) { display: none; }
+    section { padding-block: 48px; }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .btn { transition: background-color 0.15s, color 0.15s, border-color 0.15s; }
+  }
+
+  /* Base reset (the Artifact viewer supplied this; the standalone page needs its own) */
+  :root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  body { margin: 0; }
+  img { max-width: 100%; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="#top" aria-label="BastilleFirm home">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M5 2h30l3 3v30l-3 3H5l-3-3V5z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        <text x="20" y="27" text-anchor="middle" font-family="Bodoni Moda, Didot, Georgia, serif" font-size="17" font-weight="700" fill="currentColor">BF</text>
+      </svg>
+      <span>BastilleFirm</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#rates">Rates</a>
+      <a href="#files">Your files</a>
+      <a href="#how">How it works</a>
+      <a class="btn btn-solid" href="#free-edit">Free edit</a>
+    </nav>
+  </header>
+
+  <div class="hero" id="top">
+    <div>
+      <p class="label">Editing for independent creators</p>
+      <h1 style="margin-top:16px">You film. We edit, post and <em>protect</em>.</h1>
+      <p class="lede">BastilleFirm edits your clips for X, Instagram and your paid page for a flat monthly fee. We take no percentage of your earnings, we never change your passwords or payout details, and nothing is posted until you approve it.</p>
+      <div class="cta-row">
+        <a class="btn btn-solid" href="#free-edit">Get one clip edited free</a>
+        <a class="btn btn-line" href="#rates">See rates</a>
+      </div>
+      <p class="fine">New York · For creators 18 and over · ID check before any footage</p>
+    </div>
+
+    <aside class="slip" aria-label="Example of a delivered clip">
+      <div class="slip-head">
+        <span class="label">Delivery slip</span>
+        <span class="muted">clip 003</span>
+      </div>
+      <dl>
+        <dt>File</dt><dd>yourname_20261212_003_final_x.mp4</dd>
+        <dt>Platform</dt><dd>X, adult-labeled</dd>
+        <dt>Frame</dt><dd>1080 × 1920, 30 fps</dd>
+        <dt>Watermark</dt><dd>@yourhandle</dd>
+        <dt>GPS and device tags</dt><dd class="ok">removed</dd>
+        <dt>Age records</dt><dd class="ok">on file</dd>
+        <dt>Turnaround</dt><dd>41 hours</dd>
+      </dl>
+      <div class="slip-foot">
+        <span class="muted">Example delivery</span>
+        <span class="badge">Waiting for your OK</span>
+      </div>
+    </aside>
+  </div>
+
+  <section aria-labelledby="cost-h">
+    <div class="sec-head">
+      <p class="label">What it costs you</p>
+      <h2 id="cost-h">A flat fee instead of a cut</h2>
+    </div>
+    <div class="compare">
+      <div class="figure">
+        <span class="num">20 to 40%</span>
+        <p class="muted">What management agencies typically take from your earnings, every month, for as long as you stay.</p>
+      </div>
+      <div class="figure ours">
+        <span class="num">$450</span>
+        <p class="muted">BastilleFirm's starting price per month. Flat. Your earnings stay yours whether you make $3,000 or $30,000.</p>
+      </div>
+    </div>
+    <p class="math">At $6,000 a month, a 30% agency cut is <strong>$1,800</strong>. Our Edit package is <strong>$900</strong>, and you keep control of every account.</p>
+  </section>
+
+  <section id="rates" aria-labelledby="rates-h">
+    <div class="sec-head">
+      <p class="label">Rates</p>
+      <h2 id="rates-h">Four packages, cancel any time</h2>
+      <p>Every package includes editing sized for each platform and your watermark on every file. The first month is paid before work starts.</p>
+    </div>
+    <div class="rates">
+      <article class="rate">
+        <h3>Starter</h3>
+        <p class="price">$450 <small>/ month</small></p>
+        <ul>
+          <li>8 edited clips</li>
+          <li>Sized for X, Instagram and your paid page</li>
+          <li>48-hour turnaround</li>
+          <li class="per">$56 per clip</li>
+        </ul>
+      </article>
+      <article class="rate">
+        <h3>Edit</h3>
+        <p class="price">$900 <small>/ month</small></p>
+        <ul>
+          <li>20 edited clips</li>
+          <li>Everything in Starter</li>
+          <li class="per">$45 per clip, the lowest rate</li>
+        </ul>
+      </article>
+      <article class="rate">
+        <h3>Edit + Post</h3>
+        <p class="price">$1,400 <small>/ month</small></p>
+        <ul>
+          <li>Everything in Edit</li>
+          <li>Scheduled and posted to X and Instagram after you approve</li>
+        </ul>
+      </article>
+      <article class="rate">
+        <h3>Full Management</h3>
+        <p class="price">$2,000 <small>/ month</small></p>
+        <ul>
+          <li>Everything in Edit + Post</li>
+          <li>A weekly plan of ideas and captions</li>
+          <li>A monthly results report</li>
+        </ul>
+      </article>
+    </div>
+    <div class="addon">
+      <div>
+        <h3>Protection add-on</h3>
+        <p class="muted" style="margin-top:8px">Takedown notices for leaked videos, and your home address removed from people-search sites. It runs through a takedown service in your name, which you pay directly, usually $39 to $109 a month.</p>
+      </div>
+      <p class="price">+$100 <small class="muted" style="font-family:var(--body);font-size:0.9rem">/ month</small></p>
+    </div>
+    <div class="terms">
+      <p>Extra clips are $45 each, agreed in writing before the work starts.</p>
+      <p>Founding rate: our first 5 clients keep these prices for 12 months.</p>
+    </div>
+  </section>
+
+  <section id="files" aria-labelledby="files-h">
+    <div class="sec-head">
+      <p class="label">Your files</p>
+      <h2 id="files-h">How we handle your footage</h2>
+      <p>These are written into the agreement you sign, so they are promises you can enforce.</p>
+    </div>
+    <div class="rules">
+      <div class="rule">
+        <h3>Location data removed</h3>
+        <p>GPS, device and recording-date tags are stripped from every file before editing starts.</p>
+      </div>
+      <div class="rule">
+        <h3>Encrypted, offline storage</h3>
+        <p>Footage stays on encrypted drives. It is never uploaded to general cloud storage or to AI tools.</p>
+      </div>
+      <div class="rule">
+        <h3>Your accounts stay yours</h3>
+        <p>We use team or delegate access. We never change passwords, recovery details or payout settings.</p>
+      </div>
+      <div class="rule">
+        <h3>No one speaks as you</h3>
+        <p>We never message fans or subscribers while posing as you.</p>
+      </div>
+      <div class="rule">
+        <h3>You approve every post</h3>
+        <p>Nothing goes live until you say yes in writing. A text counts.</p>
+      </div>
+      <div class="rule">
+        <h3>Age records, kept properly</h3>
+        <p>We check ID on a video call and keep federal age records for everyone on camera, as the law requires.</p>
+      </div>
+      <div class="rule">
+        <h3>A clean exit</h3>
+        <p>Leave any time. We remove our access within 48 hours and delete your files within 30 days.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-h">
+    <div class="sec-head">
+      <p class="label">How it works</p>
+      <h2 id="how-h">From first message to first post</h2>
+    </div>
+    <ol class="steps">
+      <li><div><strong>A short video call</strong><p>We check your ID and talk through what you post and where.</p></div></li>
+      <li><div><strong>Sign the agreement</strong><p>You own everything. We get a limited license to edit and post for you, which ends when you leave.</p></div></li>
+      <li><div><strong>Send one clip</strong><p>Through a secure transfer link, never by DM. The first edit is free.</p></div></li>
+      <li><div><strong>Get it back within 48 hours</strong><p>Sized and watermarked for each platform, with location data removed.</p></div></li>
+      <li><div><strong>Pick a package</strong><p>The first month is paid upfront by Zelle or bank transfer. Then we invoice monthly.</p></div></li>
+    </ol>
+    <div class="leave">
+      <strong>Planning a break?</strong>
+      <p>Before parental leave or time off, we edit a backlog and keep your accounts posting from it at half the package fee, so your income keeps coming in.</p>
+    </div>
+  </section>
+
+  <section id="free-edit" aria-labelledby="free-h">
+    <div class="free">
+      <div class="sec-head" style="margin-bottom:0">
+        <p class="label">Free first edit</p>
+        <h2 id="free-h">Send one clip. Get it back edited, free.</h2>
+        <p>Email us your handle and the platforms you post on. We reply within one business day to set up the ID check.</p>
+      </div>
+      <div class="mailbox">
+        <span class="label">Email</span>
+        <span class="addr" id="addr">hello@bastillefirm.com</span>
+        <div class="copy-row">
+          <button class="btn btn-solid" type="button" id="copy">Copy address</button>
+          <a class="btn btn-line" href="mailto:hello@bastillefirm.com?subject=Free%20edit">Open email</a>
+        </div>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+        <p class="muted" style="font-size:0.9rem">18 and over only. We accept no footage before the ID check.</p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="faq-h">
+    <div class="sec-head">
+      <p class="label">Questions</p>
+      <h2 id="faq-h">Before you write</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Do you take a percentage of my earnings?</summary>
+        <p>No. You pay one flat monthly fee and keep everything you earn.</p>
+      </details>
+      <details>
+        <summary>Do you need my passwords?</summary>
+        <p>No. We use each platform's team or delegate access. Where a platform has none, you share access through a password manager and keep control of two-factor login.</p>
+      </details>
+      <details>
+        <summary>What goes on Instagram?</summary>
+        <p>Only safe-for-work teasers. Instagram removes nudity, so explicit edits go to X, labeled as adult content, and to your paid page.</p>
+      </details>
+      <details>
+        <summary>Who sees my footage?</summary>
+        <p>Only the editor working on it. It stays on encrypted drives and is never uploaded to cloud storage or AI tools.</p>
+      </details>
+      <details>
+        <summary>What if I want to stop?</summary>
+        <p>Tell us in writing. You pay only for work already delivered, and any prepaid fees for undelivered work come back within 14 days.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer>
+    <span>BastilleFirm · New York, NY</span>
+    <span>hello@bastillefirm.com · For creators 18 and over</span>
+  </footer>
+</div>
+
+<script>
+  (function () {
+    var btn = document.getElementById("copy");
+    var addr = document.getElementById("addr");
+    var status = document.getElementById("status");
+    function selectAddr() {
+      var range = document.createRange();
+      range.selectNodeContents(addr);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    }
+    btn.addEventListener("click", function () {
+      var text = addr.textContent.trim();
+      try {
+        navigator.clipboard.writeText(text).then(function () {
+          status.textContent = "Copied " + text;
+        }, function () {
+          selectAddr();
+          status.textContent = "Address selected. Copy it with your keyboard.";
+        });
+      } catch (e) {
+        selectAddr();
+        status.textContent = "Address selected. Copy it with your keyboard.";
+      }
+    });
+  })();
+</script>
+</body>
+</html>

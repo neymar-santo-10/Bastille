@@ -92,3 +92,5 @@ Format: `YYYY-MM-DD — decision — reason`
 2026-07-31 — One institution buying an item twice contributes once, at its lower price — prevents a single buyer skewing the peer median.
 
 2026-07-31 — Catch-weight lines are excluded from benchmarks entirely — no fixed quantity means no price per unit.
+
+2026-12-01 — Added creators/index.html, a static sales page for BastilleFirm creator services served at bastillefirm.com/creators — the owner chose this path; it carries noindex and no link from index.html so searches for Bastille do not surface it.

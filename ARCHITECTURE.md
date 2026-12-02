@@ -23,6 +23,8 @@ audit/
 ├── ARCHITECTURE.md
 ├── DECISIONS.md
 ├── requirements.txt
+├── creators/
+│   └── index.html              # BastilleFirm creator-services sales page; separate business, noindex, not linked from index.html
 ├── config/
 │   ├── settings.yaml           # paths, models, thresholds
 │   └── formats/
